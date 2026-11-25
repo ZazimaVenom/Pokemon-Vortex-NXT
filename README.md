@@ -55,6 +55,16 @@ The result is an actively developed browser Pokémon MMO with a modernized backe
 
 # Screenshots
 
+<img width="3840" height="2160" alt="1" src="https://github.com/user-attachments/assets/5590bbd8-c343-4502-aac7-c6cb4d2f3107" />
+
+<img width="3840" height="2160" alt="2" src="https://github.com/user-attachments/assets/b44279b5-d54c-455f-b526-a4545308aadd" />
+
+<img width="3840" height="2160" alt="3" src="https://github.com/user-attachments/assets/1e01be3e-86ce-45b2-bd58-ec86826e325f" />
+
+<img width="3840" height="2160" alt="4" src="https://github.com/user-attachments/assets/9b145598-2f9d-426f-9439-d2faa896299a" />
+
+<img width="3840" height="2160" alt="5" src="https://github.com/user-attachments/assets/b5477cee-90c5-4498-bb22-ad98492c56df" />
+
 ---
 
 # Trainer Accounts & Persistent Progress
